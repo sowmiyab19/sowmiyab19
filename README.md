@@ -1,119 +1,137 @@
-<h1 align="center">Hi 👋, I'm Sowmiya B.</h1>
+<div align="center">
 
-<h3 align="center">Full Stack Developer | Java Developer</h3>
+# SOWMIYA B.
 
-<p align="center">
-  Building scalable, efficient and user-focused applications.
-</p>
+### Full Stack Developer | Java Developer
 
-<p align="center">
-  Java • Spring Boot • React • TypeScript • Python • SQL
-</p>
+Building reliable, scalable and user-focused applications.
+
+<br>
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sowmiyab19)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sowmiya-b-1235b7358/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/b_sowmiya/)
+
+</div>
 
 ---
 
 ## 👩‍💻 About Me
 
-- 💻 Full Stack Developer with a strong focus on Java development
-- 🌱 Currently improving my skills in Spring Boot, React, and cloud technologies
-- 🚀 Interested in building scalable and user-friendly applications
-- 🧩 Passionate about problem solving and software development
-- 📚 Always learning new technologies and improving my coding skills
+I'm a **Full Stack Developer** with a strong focus on **Java development**.
+
+I enjoy designing and developing applications that are clean, scalable,
+maintainable and easy to use.
+
+- 💻 Strong interest in **Java & Full Stack Development**
+- 🌱 Currently strengthening **Spring Boot, React and backend development**
+- 🧩 Passionate about **problem solving and software development**
+- 🚀 Interested in building **real-world applications**
+- 📚 Continuously learning and improving my technical skills
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
-### Languages
+### 💻 Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,js,ts,html,css" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
 </p>
 
-### Frameworks & Libraries
+### ⚙️ Backend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=spring,react,nodejs" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST_API-005571?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
 </p>
 
-### Databases
+### 🎨 Frontend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
 </p>
 
-### Tools & Platforms
+### 🗄️ Databases
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,docker" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+</p>
+
+### 🔧 Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" />
+  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellij-idea&logoColor=white" />
 </p>
 
 ---
 
-## 🚀 What I Do
+## 🚀 Featured Projects
 
-- 🔹 Develop full-stack web applications
-- 🔹 Build RESTful APIs using Java and Spring Boot
-- 🔹 Create responsive front-end applications
-- 🔹 Work with relational and NoSQL databases
-- 🔹 Debug, test and optimize applications
-- 🔹 Learn and apply modern software development practices
+### 🏙️ CivicSnap
 
----
+**Digital Complaint Tracking System**
 
-## 📌 Featured Projects
+A full-stack application designed to streamline complaint registration,
+tracking, status updates and resolution management.
 
-### 🔹 Project 1
-> Add your best project description here.
+**Technologies:** `TypeScript` `React` `Node.js` `Database`
 
-**Technologies:** Java • Spring Boot • React • MySQL
-
-### 🔹 Project 2
-> Add your second best project description here.
-
-**Technologies:** Python • React • SQL
-
-### 🔹 Project 3
-> Add another project that demonstrates your technical skills.
-
-**Technologies:** Java • Spring Boot • REST API
+🔗 [View Project](https://github.com/sowmiyab19)
 
 ---
 
-## 📊 GitHub Stats
+### 🤖 OnboardGenius AI
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sowmiyab19&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
+**AI-Powered Employee Onboarding Management System**
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sowmiyab19&theme=tokyonight&hide_border=true" />
-</p>
+A full-stack employee onboarding platform designed to simplify
+task management, document sharing, announcements and employee assistance.
 
----
+**Technologies:** `Python` `AI` `Full Stack Development`
 
-## 📈 Most Used Languages
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sowmiyab19&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+🔗 [View Project](https://github.com/sowmiyab19)
 
 ---
 
-## 🤝 Connect With Me
+### ☕ Java Problem Solving
 
-<p align="center">
-  <a href="https://github.com/sowmiyab19">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+A collection of Java programming problems focused on improving
+problem-solving skills, algorithms and programming fundamentals.
+
+**Technologies:** `Java` `Data Structures` `Algorithms`
+
+🔗 [View Repository](https://github.com/sowmiyab19/Java-Problem)
 
 ---
 
-<p align="center">
-  💡 <i>Keep learning. Keep building. Keep growing.</i>
-</p>
+## 💡 What I Do
 
-<p align="center">
-  ⭐ Thanks for visiting my profile!
-</p>
+```text
+01  →  Design
+     Understand the problem and define a practical solution.
+
+02  →  Develop
+     Build clean and maintainable applications.
+
+03  →  Test
+     Debug, validate and improve application quality.
+
+04  →  Deploy
+     Deliver reliable solutions that solve real problems.
+
+05  →  Learn
+     Continuously explore better tools and technologies.
